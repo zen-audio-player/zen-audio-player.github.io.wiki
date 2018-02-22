@@ -15,6 +15,32 @@ This issue arises when the `master` branch of the upstream repository has been c
 If you're seeing some unexpected behavior, please create an [issue on GitHub](https://github.com/zen-audio-player/zen-audio-player.github.io/issues) with the following information:
 
 0. A screenshot
-0. Browser
-0. Browser version
-0. Operating System
+0. Browser, browser version, and operating system
+0. The expected behavior, actual behavior, and steps to reproduce it
+0. Possible solution, fix, or workaround
+
+If you create an issue for a change, improvement, or feature request:
+
+0. Give a description of the problem you're trying to solve, and why.
+0. If the feature changes current behavior, explain why your solution is better.
+
+### Pull Requests
+
+Before making a pull request:
+
+0. Read the [**CONTRIBUTING**](.github/CONTRIBUTING.md) guidelines - specifically, the steps dealing with pull requests.
+0. Make sure your code follows the code style of this project and passed all tests.
+0. Update the documentation to reflect your changes.
+
+When making a pull request, describe your changes in detail. Include the following information:
+
+#### Motivation and Context
+* Why is this change required? What problem does it solve?
+* If it fixes an open issue, include the text `Closes #1` (where 1 would be the issue number) to your commit message.
+
+#### Types of changes
+What types of changes does your code introduce?
+
+* Bug fix (non-breaking change which fixes an issue)
+* New feature (non-breaking change which adds functionality)
+* Breaking change (fix or feature that would cause existing functionality to change)
